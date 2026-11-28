@@ -1,0 +1,12 @@
+{
+  "name": "cis3339-homework1",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "postinstall": "npm install --prefix backend && npm install --prefix frontend-vue",
+    "build": "npm run build --prefix frontend-vue",
+    "start": "npm start --prefix backend"
+  }
+}
